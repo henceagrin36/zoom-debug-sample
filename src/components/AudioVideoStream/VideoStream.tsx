@@ -151,7 +151,7 @@ export default function VideoStream() {
           position: "relative",
         }}
       >
-        <ParticipantVideoWrapper>
+        {/* <ParticipantVideoWrapper>
           <VideoPlayerContainer ref={remoteVideoContainerRef} />
         </ParticipantVideoWrapper>
         <div
@@ -161,11 +161,11 @@ export default function VideoStream() {
             right: "16px",
             width: "33%",
           }}
-        >
-          <ParticipantVideoWrapper>
-            <VideoPlayerContainer ref={localVideoContainerRef} />
-          </ParticipantVideoWrapper>
-        </div>
+        > */}
+        <ParticipantVideoWrapper>
+          <VideoPlayerContainer ref={localVideoContainerRef} />
+        </ParticipantVideoWrapper>
+        {/* </div> */}
       </div>
     </div>
   );

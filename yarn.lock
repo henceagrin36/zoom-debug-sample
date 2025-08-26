@@ -343,7 +343,7 @@
     "@rolldown/pluginutils" "1.0.0-beta.27"
     "@swc/core" "^1.12.11"
 
-"@zoom/videosdk@^2.1.10":
+"@zoom/videosdk@^2.2.5":
   version "2.2.5"
   resolved "https://registry.yarnpkg.com/@zoom/videosdk/-/videosdk-2.2.5.tgz#139d501a6978dff097d28259624f2aed64a5089d"
   integrity sha512-syYBjO/DYA27Ah1iB70jVM/TrzsfVwQ7y222J7OjYSz4NConX1GfDUi49fLkyWydUeqERlfRiXP7WqxksRlJUg==
